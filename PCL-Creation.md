@@ -1,0 +1,1 @@
+Add new field here -- See `OpportunityHelper.cls` [apex class](https://github.com/charterschoolcapitalorg/csc_projects/blob/b9554f2efa3ce78edbd22a6d0b21a15f456227d6/pcl_creation/OpportunityHelper.cls#L410-L430). 
